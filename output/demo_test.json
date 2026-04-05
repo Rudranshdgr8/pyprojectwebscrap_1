@@ -1,0 +1,279 @@
+{
+  "metadata": {
+    "generated_at": "2026-04-04T16:34:18.315519",
+    "total_reviews": 10,
+    "source": "(sample data)"
+  },
+  "reviews": [
+    {
+      "review": {
+        "title": "Absolutely love this product!",
+        "text": "I've been using this wireless noise-cancelling headphone for about three weeks now\n and I'm absolutely thrilled with the purchase. The sound quality is exceptional -\n crystal clear highs, rich mids, and deep bass that doesn't overpower. The\n noise cancellation is truly best-in-class; I can wear these on my daily subway\n commute and not hear a thing. Battery life is phenomenal too - I charge them\n maybe once a week with about 4-5 hours of daily use. The comfort level is\n outstanding, even during long listening sessions. The ear cups are soft memory\n foam that doesn't press on my ears. Build quality feels premium with a solid\n headband and smooth hinges. The carrying case is also a nice touch. Highly\n recommend for anyone looking for a premium audio experience!",
+        "rating": 5.0,
+        "author": "Sarah M.",
+        "date": "January 15, 2024",
+        "verified_purchase": true,
+        "helpful_votes": 42,
+        "source_url": "(sample data)"
+      },
+      "preprocessing": {
+        "token_count": 163,
+        "num_chunks": 1
+      },
+      "analysis": {
+        "sentiment": "positive",
+        "confidence": 0.95,
+        "summary": "[MOCK] I've been using this wireless noise-cancelling headphone for about three weeks now\n and I'm absol....",
+        "key_points": [
+          "Absolutely love this product!",
+          "Detailed review with extensive feedback",
+          "Rated 5.0/5 stars"
+        ],
+        "aspects": {}
+      }
+    },
+    {
+      "review": {
+        "title": "Broke after 2 weeks - terrible quality",
+        "text": "Very disappointed with this purchase. The left ear cup stopped working after\n just two weeks of normal use. The Bluetooth connection is incredibly unreliable\n - it drops out every few minutes, which makes phone calls impossible. The\n noise cancellation is mediocre at best and creates an annoying pressure feeling\n in my ears. The build quality feels cheap and plasticky despite the premium price\n tag. The headband already shows signs of wear. I've tried contacting customer\n support but got no response after three emails. Save your money and buy something\n else. This is the worst audio product I've ever owned. I'm requesting a refund\n and will never buy from this brand again.",
+        "rating": 1.0,
+        "author": "Mike T.",
+        "date": "February 3, 2024",
+        "verified_purchase": true,
+        "helpful_votes": 28,
+        "source_url": "(sample data)"
+      },
+      "preprocessing": {
+        "token_count": 135,
+        "num_chunks": 1
+      },
+      "analysis": {
+        "sentiment": "negative",
+        "confidence": 0.75,
+        "summary": "[MOCK] Very disappointed with this purchase.",
+        "key_points": [
+          "Broke after 2 weeks - terrible quality",
+          "Detailed review with extensive feedback",
+          "Rated 1.0/5 stars"
+        ],
+        "aspects": {}
+      }
+    },
+    {
+      "review": {
+        "title": "Good sound, but comfort needs improvement",
+        "text": "The sound quality on these headphones is genuinely impressive for the price\n point. Music sounds rich and detailed, and the noise cancellation does a decent\n job on flights. However, I can't wear them for more than an hour without my\n ears getting uncomfortably hot and sore. The clamping force is too tight for\n my head. The touch controls on the ear cup are also frustratingly inconsistent\n - sometimes a tap registers, sometimes it doesn't, and I end up skipping\n songs when I just wanted to adjust the volume. Battery life lives up to the\n claim though, and the quick charge feature is convenient. If they fixed the\n comfort issues, these would be a 5-star product.",
+        "rating": 3.0,
+        "author": "Jennifer L.",
+        "date": "March 10, 2024",
+        "verified_purchase": true,
+        "helpful_votes": 15,
+        "source_url": "(sample data)"
+      },
+      "preprocessing": {
+        "token_count": 143,
+        "num_chunks": 1
+      },
+      "analysis": {
+        "sentiment": "positive",
+        "confidence": 0.95,
+        "summary": "[MOCK] The sound quality on these headphones is genuinely impressive for the price\n point.",
+        "key_points": [
+          "Good sound, but comfort needs improvement",
+          "Detailed review with extensive feedback",
+          "Rated 3.0/5 stars"
+        ],
+        "aspects": {}
+      }
+    },
+    {
+      "review": {
+        "title": "Great value for money",
+        "text": "I did a lot of research before buying these headphones and I'm glad I chose\n them over the more expensive alternatives. They deliver about 90% of the\n performance of headphones costing twice as much. Sound quality is excellent\n with good bass response and clear vocals. ANC works well in most environments.\n The multipoint connection is a killer feature - I can switch between my laptop\n and phone seamlessly. Build quality is solid, though the plastic doesn't feel\n quite as premium as metal alternatives. Only reason I'm not giving 5 stars\n is that the app is clunky and the EQ presets are mediocre. But for the price,\n you really can't beat these.",
+        "rating": 4.0,
+        "author": "David R.",
+        "date": "January 28, 2024",
+        "verified_purchase": false,
+        "helpful_votes": 8,
+        "source_url": "(sample data)"
+      },
+      "preprocessing": {
+        "token_count": 136,
+        "num_chunks": 1
+      },
+      "analysis": {
+        "sentiment": "positive",
+        "confidence": 0.95,
+        "summary": "[MOCK] I did a lot of research before buying these headphones and I'm glad I chose\n them over the more e....",
+        "key_points": [
+          "Great value for money",
+          "Detailed review with extensive feedback",
+          "Rated 4.0/5 stars"
+        ],
+        "aspects": {}
+      }
+    },
+    {
+      "review": {
+        "title": "Perfect for work from home",
+        "text": "As someone who works from home with two young kids, these headphones have been\n a game changer. The noise cancellation blocks out the background chaos and lets\n me focus on meetings and deep work. The microphone quality is surprisingly good\n too - my colleagues say I sound clearer than I did with my previous headset.\n The transparency mode is perfect for when I need to hear what's happening\n around the house. Comfort-wise, I wear them for 4-6 hours daily without any\n issues. The battery easily lasts through a full work week. Best purchase I've\n made for my home office setup. Worth every penny!",
+        "rating": 5.0,
+        "author": "Amanda K.",
+        "date": "February 20, 2024",
+        "verified_purchase": true,
+        "helpful_votes": 33,
+        "source_url": "(sample data)"
+      },
+      "preprocessing": {
+        "token_count": 125,
+        "num_chunks": 1
+      },
+      "analysis": {
+        "sentiment": "positive",
+        "confidence": 0.95,
+        "summary": "[MOCK] As someone who works from home with two young kids, these headphones have been\n a game changer.",
+        "key_points": [
+          "Perfect for work from home",
+          "Detailed review with extensive feedback",
+          "Rated 5.0/5 stars"
+        ],
+        "aspects": {}
+      }
+    },
+    {
+      "review": {
+        "title": "Not worth the hype",
+        "text": "I bought these based on all the glowing reviews and I'm quite let down. The\n noise cancellation has a noticeable hiss in quiet environments. Sound quality\n is decent but nothing special compared to my old headphones that cost half the\n price. The biggest issue is the Bluetooth connectivity - it struggles to\n maintain a stable connection even within the same room. I've had multiple\n instances where the audio drops out for a second during calls, which is\n embarrassing during work meetings. The touch controls are also more of a\n gimmick than a useful feature. Physical buttons would have been much better.\n Overall, overpriced and under-delivering on promises.",
+        "rating": 2.0,
+        "author": "Robert P.",
+        "date": "March 5, 2024",
+        "verified_purchase": false,
+        "helpful_votes": 19,
+        "source_url": "(sample data)"
+      },
+      "preprocessing": {
+        "token_count": 132,
+        "num_chunks": 1
+      },
+      "analysis": {
+        "sentiment": "negative",
+        "confidence": 0.75,
+        "summary": "[MOCK] I bought these based on all the glowing reviews and I'm quite let down.",
+        "key_points": [
+          "Not worth the hype",
+          "Detailed review with extensive feedback",
+          "Rated 2.0/5 stars"
+        ],
+        "aspects": {}
+      }
+    },
+    {
+      "review": {
+        "title": "Audiophile approved - exceptional quality",
+        "text": "I'm a music producer and I usually stick to wired studio monitors, but these\n wireless headphones genuinely impressed me. The frequency response is remarkably\n flat and accurate for a consumer product. The LDAC codec support means I'm\n getting near-lossless quality over Bluetooth. I tested them with reference\n tracks across genres - from classical orchestral pieces to hip-hop production -\n and the detail retrieval is outstanding. The spatial imaging is wide and\n precise. Noise cancellation is effective without coloring the sound, which is\n rare. These have earned a permanent spot in my gear collection. If you care\n about audio quality above all else, look no further.",
+        "rating": 5.0,
+        "author": "Chris W.",
+        "date": "January 5, 2024",
+        "verified_purchase": true,
+        "helpful_votes": 56,
+        "source_url": "(sample data)"
+      },
+      "preprocessing": {
+        "token_count": 130,
+        "num_chunks": 1
+      },
+      "analysis": {
+        "sentiment": "positive",
+        "confidence": 0.95,
+        "summary": "[MOCK] I'm a music producer and I usually stick to wired studio monitors, but these\n wireless headphones....",
+        "key_points": [
+          "Audiophile approved - exceptional quality",
+          "Detailed review with extensive feedback",
+          "Rated 5.0/5 stars"
+        ],
+        "aspects": {}
+      }
+    },
+    {
+      "review": {
+        "title": "Average headphones, nothing special",
+        "text": "These are fine. Nothing more, nothing less. Sound is ok, noise cancellation\n is ok, comfort is ok. They do what they're supposed to do. I'm not blown away\n by anything but there's nothing particularly wrong either. The case is nice\n and compact. Bluetooth pairing was straightforward. Battery life matches what's\n advertised. For the price, I expected a little more wow factor. They feel like\n a solid B-grade product. If you need headphones and have the budget, they'll\n do the job. But I wouldn't call them exceptional by any means.",
+        "rating": 3.0,
+        "author": "Lisa G.",
+        "date": "February 14, 2024",
+        "verified_purchase": true,
+        "helpful_votes": 5,
+        "source_url": "(sample data)"
+      },
+      "preprocessing": {
+        "token_count": 119,
+        "num_chunks": 1
+      },
+      "analysis": {
+        "sentiment": "positive",
+        "confidence": 0.95,
+        "summary": "[MOCK] These are fine.",
+        "key_points": [
+          "Average headphones, nothing special",
+          "Detailed review with extensive feedback",
+          "Rated 3.0/5 stars"
+        ],
+        "aspects": {}
+      }
+    },
+    {
+      "review": {
+        "title": "Upgraded from budget headphones - huge improvement",
+        "text": "Coming from a $30 pair of headphones, putting these on was like hearing music\n for the first time. The soundstage is incredibly wide and instruments have real\n separation. I noticed details in songs I've listened to hundreds of times before.\n The ANC is like a superpower on the bus - complete silence. Comfort is great,\n though they do get a bit warm after 2+ hours. The app has some nice features\n like customizable EQ and a find-my-headphones function. My only complaint is\n the carrying case could be more compact. Taking a star off because the white\n color shows smudges and fingerprints way too easily. Still, massive upgrade\n from budget options and I'd recommend these to anyone looking to step up their\n audio game.",
+        "rating": 4.0,
+        "author": "Thomas J.",
+        "date": "March 22, 2024",
+        "verified_purchase": true,
+        "helpful_votes": 12,
+        "source_url": "(sample data)"
+      },
+      "preprocessing": {
+        "token_count": 154,
+        "num_chunks": 1
+      },
+      "analysis": {
+        "sentiment": "positive",
+        "confidence": 0.95,
+        "summary": "[MOCK] Coming from a $30 pair of headphones, putting these on was like hearing music\n for the first time.",
+        "key_points": [
+          "Upgraded from budget headphones - huge improvement",
+          "Detailed review with extensive feedback",
+          "Rated 4.0/5 stars"
+        ],
+        "aspects": {}
+      }
+    },
+    {
+      "review": {
+        "title": "Received a defective unit - avoid!",
+        "text": "DON'T BUY THESE. I received a defective unit - the right ear cup makes a\n rattling noise at any volume above 50%. The noise cancellation creates a\n horrible buzzing sound. I tried to return them but the process has been a\n nightmare. Customer service put me on hold for 45 minutes, then told me I\n need to ship them back at MY expense even though the product arrived broken.\n This is absolutely unacceptable for a product at this price point. I've seen\n several other reviews mentioning quality control issues, so it's clearly a\n systemic problem. I've filed a complaint with the BBB. Zero stars if I could.\n This company should be ashamed of their product and their customer service.",
+        "rating": 1.0,
+        "author": "Patricia H.",
+        "date": "March 30, 2024",
+        "verified_purchase": true,
+        "helpful_votes": 67,
+        "source_url": "(sample data)"
+      },
+      "preprocessing": {
+        "token_count": 144,
+        "num_chunks": 1
+      },
+      "analysis": {
+        "sentiment": "negative",
+        "confidence": 0.88,
+        "summary": "[MOCK] DON'T BUY THESE.",
+        "key_points": [
+          "Received a defective unit - avoid!",
+          "Detailed review with extensive feedback",
+          "Rated 1.0/5 stars"
+        ],
+        "aspects": {}
+      }
+    }
+  ]
+}
